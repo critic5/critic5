@@ -1,1 +1,1 @@
-![Critic5](critic-github-banner.png)
+![critic5](critic-github-banner.png)
